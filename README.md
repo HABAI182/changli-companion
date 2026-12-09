@@ -46,4 +46,4 @@ npm run package:windows
 
 当前模型入口为 `public/models/changli/live-reference-repair-v71-candidate/`。运行资源全部随源码保留；可编辑 CMO3 的私有保管和 SHA256 见 [authoring](authoring/README.md)。表情、轮廓与部分动态包含运行时补绘，不代表新的 CMO3/MOC3 导出；精细原生表情、完整抬臂和最终美术验收仍未全部完成。
 
-素材来源见 [ASSETS.md](ASSETS.md)，代码、角色和 SDK 的许可分别见 [许可范围](LICENSE-SCOPE.md)与[第三方说明](THIRD-PARTY-NOTICES.md)。欢迎自愿[赞助开发](docs/sponsor/README.md)。维护发布时使用[发行检查表](docs/RELEASE-CHECKLIST.md)。
+素材来源见 [ASSETS.md](ASSETS.md)，代码、角色和 SDK 的许可分别见 [许可范围](LICENSE-SCOPE.md)与[第三方说明](THIRD-PARTY-NOTICES.md)。维护发布时使用[发行检查表](docs/RELEASE-CHECKLIST.md)。
